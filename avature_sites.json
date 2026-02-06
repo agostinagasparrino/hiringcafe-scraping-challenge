@@ -1,0 +1,62 @@
+[
+  {
+    "company": "Bloomberg",
+    "url": "https://bloomberg.avature.net/careers",
+    "limit_page": 2,
+    "limit_rank": 50
+  },
+  {
+    "company": "UCLA Health",
+    "url": "https://uclahealth.avature.net/careers",
+    "limit_page": 2,
+    "limit_rank": 50
+  },
+  {
+    "company": "CBS",
+    "url": "https://cbs.avature.net/careers",
+    "limit_page": 2,
+    "limit_rank": 50
+  },
+  {
+    "company": "Maximus",
+    "url": "https://maximus.avature.net/careers",
+    "limit_page": 2,
+    "limit_rank": 50
+  },
+  {
+    "company": "Unifi",
+    "url": "https://unifi.avature.net/careers",
+    "limit_page": 2,
+    "limit_rank": 50
+  },
+  {
+    "company": "Synopsys",
+    "url": "https://synopsys.avature.net/careers",
+    "limit_page": 2,
+    "limit_rank": 50
+  },
+  {
+    "company": "Ally Financial",
+    "url": "https://ally.avature.net/careers",
+    "limit_page": 2,
+    "limit_rank": 50
+  },
+  {
+    "company": "GSK",
+    "url": "https://gsk.avature.net/careers",
+    "limit_page": 2,
+    "limit_rank": 50
+  },
+  {
+    "company": "DXC Technology",
+    "url": "https://dxc.avature.net/careers",
+    "limit_page": 2,
+    "limit_rank": 50
+  },
+  {
+    "company": "AstraZeneca",
+    "url": "https://astrazeneca.avature.net/careers",
+    "limit_page": 2,
+    "limit_rank": 50
+  }
+]
